@@ -1,4 +1,4 @@
-**Team Name** : Extendor <br>
+**Team Name** : Extender <br>
 **Project Type** : Chrome extension <br>
 **College Name** : Anna University <br>
 **Project** : Login once<br><br>
