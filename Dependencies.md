@@ -11,3 +11,5 @@ An api of google drive to save the file to drive without app authentication
 
 An open source Javascript Drive file browser
 * [Drive file browser](http://bytutorial.com/tutorials/google-api/introduction-to-google-drive-api-using-javascript)
+
+### Copyrights
