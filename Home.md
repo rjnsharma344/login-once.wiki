@@ -1,1 +1,1 @@
-Welcome to the login-once wiki!
+# Login once
