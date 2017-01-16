@@ -1,0 +1,1 @@
+This code uses following apis provided by chrome for extensions
