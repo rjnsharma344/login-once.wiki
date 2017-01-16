@@ -13,4 +13,4 @@ An open source Javascript Drive file browser
 * [Drive file browser](http://bytutorial.com/tutorials/google-api/introduction-to-google-drive-api-using-javascript)
 
 ### License of the codes
-All the code from these dependencies are modified as allowed by the licenses provided within the codes. None of the license text are edited. To search for the documentation of this project within a modified code search for "Login once"
+All the code from these dependencies are modified as allowed by the licenses provided within the codes. None of the license text are edited. To search for the documentation of this project within a modified code search for "LOGIN ONCE"
