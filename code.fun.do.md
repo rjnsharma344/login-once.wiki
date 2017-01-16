@@ -12,7 +12,7 @@ The "Login once" extension allows you to back all the login sessions you are hav
 
 **Project Package with documentation** : Not Submitted 
 
-**Project Demo video**: Not Submitted
+**Project Demo video**: Not Submitted<br>
 **Team Members** : 
 
 `Name`&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`Email`
