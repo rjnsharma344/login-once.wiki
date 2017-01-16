@@ -1,5 +1,5 @@
 ### To install
-* Download the login_once.crx
+* Download the login_once.crx from releases page
 * Go to your chrome browser 
 * Open [chrome extensions] (chrome://extensions/) by typing "chrome://extensions/" in the address bar
     Click on the image to open
