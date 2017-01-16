@@ -1,6 +1,6 @@
 **Team Name** : Extendor 
 
-**Project Type **: Chrome extension 
+**Project Type ** : Chrome extension 
 
 **College Name** : Anna University 
 
