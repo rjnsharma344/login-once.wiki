@@ -1,7 +1,7 @@
 **Team Name** : Extendor <br>
 **Project Type** : Chrome extension <br>
 **College Name** : Anna University <br>
-**Project** : Login once<br>
+**Project** : Login once<br><br>
 **Project Description** : <br>
 The "Login once" extension allows you to back all the login sessions you are having in a browser to your google drive. It can loaded from anywhere else with the extension in seconds. It saves the cookies in an encrypted form in users drive and allows him to load it anywhere when required. <br><br>
 **Project Package with documentation** : Not Submitted <br>
