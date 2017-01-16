@@ -6,4 +6,5 @@ Login once is a chrome extension which can be installed in chrome browser and us
 [Installation guide] (https://github.com/rjnsharma344/login-once/wiki/Installation)
 
 [Dependencies](https://github.com/rjnsharma344/login-once/wiki/Dependencies)
+
 [Release notes] (https://github.com/rjnsharma344/login-once/releases/download/0.0.0.1/)
