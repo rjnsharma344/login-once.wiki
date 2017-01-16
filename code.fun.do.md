@@ -13,6 +13,6 @@ Project Package with documentation: Not Submitted
 Project Demo video: Not Submitted
 **Team Members** : 
 
-`Name            Email`
+`Name`           `Email`
 
 `Arjun Sharmaa I rjnsharma344@hotmail.com`
