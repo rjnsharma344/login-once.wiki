@@ -8,3 +8,6 @@ A simple php script to encrypt and decrypt data with user specified key
 An api of google drive to save the file to drive without app authentication
 * [Rest v3 api](https://developers.google.com/drive/v3/web/savetodrive)
 * [Javascript used](https://apis.google.com/js/platform.js)
+
+An open source Javascript Drive file browser
+* [Drive file browser](http://bytutorial.com/tutorials/google-api/introduction-to-google-drive-api-using-javascript)
