@@ -9,4 +9,4 @@ The "Login once" extension allows you to back all the login sessions you are hav
 **Team Members** : <br>
 `Name`&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`Email`
 
-`Arjun Sharmaa I` `rjnsharma344@hotmail.com`
+`Arjun Sharmaa I` `rjnsharma344[at]hotmail[dot]com`
